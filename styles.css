@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+/* Set root font and Bonus Background/Color styles */
+:root {
+    font-family: 'Orbitron', sans-serif;
+    background-image: url("STTNG.jpg");
+    background-size: cover;
+    background-position: center;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+h1 {
+    font-size: 50px;
+    letter-spacing: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+/* BONUS: Centering h2, h3, and h4 in 3 lines */
+h2, h3, h4 {
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5em; /* 40px / 16px default = 2.5em */
+}
+
+h4 {
+    letter-spacing: 15px;
+    font-family: 'Press Start 2P', system-ui; /* BONUS */
+}
+
+#series-movies {
+    font-size: 20px;
+}
+
+li {
+    line-height: 2;
+    font-size: 1rem; /* BONUS: 16px = 1rem */
+}
+
+span {
+    font-weight: bold;
+}
+
+#characters {
+    font-size: 18px;
+}
